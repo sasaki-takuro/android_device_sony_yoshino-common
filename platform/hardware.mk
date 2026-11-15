@@ -104,14 +104,13 @@ PRODUCT_PACKAGES += \
     android.hardware.keymaster@3.0.vendor
 
 PRODUCT_PACKAGES += \
-    android.hardware.light@2.0-impl \
-    android.hardware.light@2.0-service
+    android.hardware.lights-service.yoshino
 
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
 
 PRODUCT_PACKAGES += \
-    vendor.qti.hardware.memtrack-service
+    android.hardware.memtrack-service.yoshino
 
 PRODUCT_PACKAGES += \
     android.system.net.netd@1.1.vendor

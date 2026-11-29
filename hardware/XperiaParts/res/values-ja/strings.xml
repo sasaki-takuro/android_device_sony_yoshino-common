@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_title">Xperia パーツ</string>
+    <string name="device_settings_summary">拡張設定</string>
+
+    <string name="gesture">ジェスチャー</string>
+    <string name="glove_mode">グローブモード</string>
+    <string name="glove_mode_summary">手袋を着けたままでも画面のタッチ操作に反応するようにする</string>
+
+    <string name="smart_stamina_mode">スマート STAMINA モード</string>
+    <string name="smart_stamina_summary">新しいタッチ入力がない場合に clearpad ドライバのスキャン間隔を延ばして省電力化</string>
+
+    <string name="network_switcher">ネットワークスイッチャー</string>
+    <string name="status">ステータス</string>
+    <string name="sony_modem_notification">Sony モデム通知</string>
+    <string name="sony_modem_notification_summary">起動時に通知を表示</string>
+    <string name="logs">ログ</string>
+    <string name="customization_selector">Customization Selector</string>
+    <string name="modem_switcher_activity">Modem Switcher アクティビティ</string>
+    <string name="modem_switcher_activity_summary">誤ったモデムが使用されている場合にキャリア固有のモデムを選択</string>
+
+    <string name="network_switcher_service">サービス</string>
+    <string name="ns_summary">一度 3G などの下位ネットワークモードに切り替えないと SIM が通信できない場合、このサービスを有効にすると自動で切り替えを行います。\n3G で起動し、SIM が圏内に入った後に（LTE が有効な場合は設定に応じて）LTE へ切り替えます。</string>
+    <string name="sim_slot">SIM スロット</string>
+    <string name="sim_slot_summary">ネットワークスイッチャーを動作させる SIM スロットを選択します。\n選択中のスロット:</string>
+    <string name="ims_title">IMS 機能</string>
+    <string name="ims_summary"><b>純正 ROM で動作していた場合に限り</b>、IMS、VoLTE、VoWiFi、Wi-Fi 通話などの機能を有効にします。</string>
+    <string name="modem_title">モデムの再適用</string>
+    <string name="modem_summary">IMS 有効時、起動ごとに MBN を適用しないと一部キャリアでモデムがクラッシュする場合があります。そのような問題の改善に使用します。</string>
+</resources>

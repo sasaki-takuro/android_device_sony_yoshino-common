@@ -72,9 +72,6 @@ PRODUCT_PACKAGES += \
     android.hardware.configstore@1.1-service
 
 PRODUCT_PACKAGES += \
-    vendor.lineage.livedisplay-service.sdm
-
-PRODUCT_PACKAGES += \
     android.hardware.drm@1.3.vendor \
     android.hardware.drm-service.clearkey
 
@@ -109,9 +106,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.light@2.0-impl \
     android.hardware.light@2.0-service
-
-PRODUCT_PACKAGES += \
-    vendor.lineage.health-service.default
 
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.memtrack-service

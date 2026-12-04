@@ -26,7 +26,6 @@ rild.libpath                         u:object_r:vendor_rild_libpath_prop:s0
 
 ro.network.auto_selection_only       u:object_r:vendor_radio_prop:s0
 
-ro.telephony.use_old_mnc_mcc_format  u:object_r:vendor_telephony_mnc_prop:s0
 
 ro.semc.version.                     u:object_r:semc_version_prop:s0
 ro.semc.product.                     u:object_r:semc_product_prop:s0

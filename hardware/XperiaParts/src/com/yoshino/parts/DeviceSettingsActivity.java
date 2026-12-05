@@ -18,8 +18,11 @@ package com.yoshino.parts;
 
 import android.app.Activity;
 import android.app.Fragment;
+import android.graphics.Insets;
 import android.os.Bundle;
 import android.view.MenuItem;
+import android.view.View;
+import android.view.WindowInsets;
 
 public class DeviceSettingsActivity extends Activity {
 
@@ -28,6 +31,17 @@ public class DeviceSettingsActivity extends Activity {
         super.onCreate(bundle);
 
         getActionBar().setDisplayHomeAsUpEnabled(true);
+
+        View contentView = findViewById(android.R.id.content);
+        if (contentView != null) {
+            contentView.setOnApplyWindowInsetsListener((v, windowInsets) -> {
+                Insets insets = windowInsets.getInsets(
+                        WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+                v.setPadding(insets.left, insets.top, insets.right, insets.bottom);
+                return windowInsets;
+            });
+            contentView.requestApplyInsets();
+        }
 
         Fragment fragment = getFragmentManager().findFragmentById(android.R.id.content);
         DeviceSettingsFragment deviceSettingsFragment;

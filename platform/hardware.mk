@@ -162,3 +162,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     XperiaParts
+
+PRODUCT_PACKAGES += \
+    vendor.lineage.health-service.default

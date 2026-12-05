@@ -60,3 +60,9 @@ type sysfs_ufs, fs_type, sysfs_type;
 
 # vendor
 type ffu_firmware_file, file_type, vendor_file_type;
+
+# AxionOS common sepolicy compatibility (msm8998 legacy-um)
+type vendor_sysfs_battery_supply, sysfs_type, fs_type;
+type vendor_sysfs_devfreq, fs_type, sysfs_type;
+type vendor_sysfs_graphics, sysfs_type, fs_type;
+type vendor_sysfs_kgsl, sysfs_type, fs_type;

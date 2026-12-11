@@ -315,6 +315,9 @@ firmware_directories /vendor/firmware_mnt/image/
 /dev/block/platform/soc/1da4000.ufshc/by-name/frp       0600   system     system
 /dev/block/platform/soc/1da4000.ufshc/by-name/bspdata   0600   system     system
 
+# Trim Area partition for tad
+/dev/block/platform/soc/1da4000.ufshc/by-name/TA        0770   oem_2997   oem_2997
+
 # Kmsg device
 /dev/kmsg                                               0620   root       system
 

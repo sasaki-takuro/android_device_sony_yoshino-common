@@ -69,9 +69,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.camera.device@1.0.vendor
 
 PRODUCT_PACKAGES += \
-    android.hardware.configstore@1.1-service
-
-PRODUCT_PACKAGES += \
     vendor.lineage.livedisplay-service.sdm
 
 PRODUCT_PACKAGES += \

@@ -19,5 +19,19 @@ LOCAL_PATH := $(call my-dir)
 ifneq ($(filter yoshino,$(PRODUCT_PLATFORM)),)
 ifneq ($(filter lilac lilac_dcm poplar poplar_canada poplar_dsds poplar_kddi maple maple_dsds, $(TARGET_DEVICE)),)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vmlinux.btf
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_CLASS := ETC
+LOCAL_MODULE_PATH := $(TARGET_OUT)/etc/btf
+include $(BUILD_SYSTEM)/base_rules.mk
+
+$(LOCAL_BUILT_MODULE): $(PRODUCT_OUT)/kernel
+	@mkdir -p $(dir $@)
+	cp -f $(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/vmlinux.btf $@
+
+ALL_DEFAULT_INSTALLED_MODULES += $(LOCAL_INSTALLED_MODULE)
+
 endif
 endif

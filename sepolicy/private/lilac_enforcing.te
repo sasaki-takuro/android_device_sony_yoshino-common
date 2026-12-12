@@ -5,3 +5,9 @@ allow bootanim mediametrics_service:service_manager find;
 binder_call(bootanim, audioserver)
 binder_call(audioserver, bootanim)
 binder_call(bootanim, mediametrics)
+
+# Allow bpfloader to read bind-mounted BTF from system
+allow bpfloader system_file:file r_file_perms;
+
+# Allow init to bind-mount BTF onto /sys/kernel/btf/vmlinux
+allow init sysfs_btf:file { mounton };

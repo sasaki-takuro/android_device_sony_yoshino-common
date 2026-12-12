@@ -23,6 +23,17 @@ TARGET_KERNEL_SOURCE  := kernel/sony/msm8998
 TARGET_KERNEL_VERSION := 4.4
 TARGET_KERNEL_CLANG_VERSION := r547379
 
+# The 4.4 compat vDSO still needs the 32-bit ARM toolchain prefix.
+YOSHINO_KERNEL_ARM32_PREFIX ?= arm-linux-androidkernel-
+TARGET_KERNEL_ADDITIONAL_FLAGS += CROSS_COMPILE_ARM32=$(YOSHINO_KERNEL_ARM32_PREFIX)
+
+# This kernel derives Clang's ARM64 target from the cross-compiler prefix.
+YOSHINO_KERNEL_ARM64_PREFIX ?= aarch64-linux-gnu-
+TARGET_KERNEL_ADDITIONAL_FLAGS += CROSS_COMPILE=$(YOSHINO_KERNEL_ARM64_PREFIX)
+TARGET_KERNEL_ADDITIONAL_FLAGS += CLANG_TRIPLE=aarch64-linux-gnu-
+TARGET_KERNEL_ADDITIONAL_FLAGS += AR=llvm-ar NM=llvm-nm OBJCOPY=llvm-objcopy
+TARGET_KERNEL_ADDITIONAL_FLAGS += OBJDUMP=llvm-objdump STRIP=llvm-strip
+
 BOARD_KERNEL_CMDLINE += ehci-hcd.park=3
 BOARD_KERNEL_CMDLINE += lpm_levels.sleep_disabled=1
 BOARD_KERNEL_CMDLINE += sched_enable_hmp=0

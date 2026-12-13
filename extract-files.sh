@@ -128,7 +128,7 @@ sed -i 's/writepid \/dev\/cpuset\/camera-daemon\/tasks\ \/dev\/stune\/top-app\/t
 
 CAM_RC="${DEVICE_COMMON_ROOT}"/vendor/etc/init/vendor.somc.hardware.camera.provider@1.0-service.rc
 if ! grep -q "cama15" "${CAM_RC}"; then
-  sed -i '/capabilities SYS_NICE/a\    setenv LD_PRELOAD /vendor/lib/libsensorfix.so:/vendor/lib/cama15/libutils.so:/vendor/lib/cama15/libui.so:/vendor/lib/cama15/libc++.so\n    setenv LD_LIBRARY_PATH /vendor/lib/cama15:/vendor/lib:/system/lib' "${CAM_RC}"
+  sed -i '/capabilities SYS_NICE/a\    setenv LD_PRELOAD /vendor/lib/libsensorfix.so:/vendor/lib/cama15/libutils.so:/vendor/lib/cama15/libui.so\n    setenv LD_LIBRARY_PATH /vendor/lib/cama15:/vendor/lib:/system/lib' "${CAM_RC}"
 fi
 
 # Enforcing camera compatibility fixups

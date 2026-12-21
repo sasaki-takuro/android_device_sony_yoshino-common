@@ -143,7 +143,7 @@ ifeq ($(KSU_ENABLED), true)
     PRODUCT_NAME_SUFFIX := -KSU
 endif
 
-BOARD_KERNEL_CMDLINE += loglevel=8
-BOARD_KERNEL_CMDLINE += printk.devkmsg=on
+BOARD_KERNEL_CMDLINE += loglevel=4
+BOARD_KERNEL_CMDLINE += printk.devkmsg=ratelimit
 BOARD_KERNEL_CMDLINE += panic_on_oops=1
 BOARD_KERNEL_CMDLINE += panic=5

@@ -408,9 +408,9 @@ on boot
 
     # Tof sensor
     chown cameraserver camera /dev/i2c-8
-    chmod 666 /dev/i2c-8
+    chmod 0660 /dev/i2c-8
     chown cameraserver camera /sys/devices/virtual/input/tof_sensor/tof_power_ctl
-    chmod 666 /sys/devices/virtual/input/tof_sensor/tof_power_ctl
+    chmod 0660 /sys/devices/virtual/input/tof_sensor/tof_power_ctl
 
     # RGBC-IR sensor
     chown cameraserver camera /sys/devices/virtual/input/rgbcir_sensor/als_Itime
@@ -429,15 +429,15 @@ on boot
     chown cameraserver camera /sys/devices/virtual/input/rgbcir_sensor/chip_id
     chown cameraserver camera /sys/devices/virtual/input/rgbcir_sensor/chip_pow
 
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_Itime
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_auto_gain
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_channel
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_gain
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_persist
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_power_state
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_thres
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/als_thresh_deltaP
-    chmod 666 /sys/devices/virtual/input/rgbcir_sensor/chip_pow
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_Itime
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_auto_gain
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_channel
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_gain
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_persist
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_power_state
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_thres
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/als_thresh_deltaP
+    chmod 0660 /sys/devices/virtual/input/rgbcir_sensor/chip_pow
 
     chown system audio /sys/class/leds/vibrator/activate
     chmod 0660 /sys/class/leds/vibrator/activate

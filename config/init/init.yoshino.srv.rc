@@ -12,18 +12,6 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-### ADB OVER NETWORK
-on property:adb.network.port.es=*
-    setprop service.adb.tcp.port ${adb.network.port.es}
-
-on property:service.adb.tcp.port=5555
-    stop adbd
-    start adbd
-
-on property:service.adb.tcp.port=-1
-    stop adbd
-    start adbd
-
 ### ADSP FastRPC
 service adsprpcd /system/vendor/bin/adsprpcd
    class main
@@ -122,16 +110,6 @@ service charger /system/bin/charger
     capabilities SYS_BOOT
     seclabel u:r:charger:s0
     task_profiles ServiceCapacityLow
-
-service qbcharger /charger -m 1
-    disabled
-    oneshot
-
-on property:sys.qbcharger.enable=true
-    start qbcharger
-
-on property:sys.qbcharger.enable=false
-    stop qbcharger
 
 ### PD MAPPER
 service pd_mapper /system/vendor/bin/pd-mapper

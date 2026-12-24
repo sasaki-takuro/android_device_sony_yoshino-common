@@ -132,6 +132,6 @@ endif
 
 BOARD_KERNEL_CMDLINE += loglevel=4
 BOARD_KERNEL_CMDLINE += printk.devkmsg=ratelimit
-BOARD_KERNEL_CMDLINE += panic_on_oops=1
+BOARD_KERNEL_CMDLINE += oops=panic
 BOARD_KERNEL_CMDLINE += panic=5
 BOARD_KERNEL_CMDLINE += msm_poweroff.download_mode=0

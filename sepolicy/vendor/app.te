@@ -1,8 +1,3 @@
 # app.te
 
 get_prop(appdomain, exported_camera_prop);
-
-# Allow 3DMark (untrusted_app) to read GPU clock and frequency info
-# Fixes: avc: denied { read } for name="kgsl-3d0" ...
-r_dir_file(untrusted_app, sysfs_kgsl)
-r_dir_file(untrusted_app, vendor_sysfs_kgsl_gpuclk)

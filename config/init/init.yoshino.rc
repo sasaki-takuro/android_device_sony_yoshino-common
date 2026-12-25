@@ -538,10 +538,6 @@ on property:sys.boot_completed=1
     # Partly from init.qcom.post_boot.sh
 
     # Configure memory parameters
-    write /sys/module/lowmemorykiller/parameters/adj_max_shift 606
-    write /sys/module/lowmemorykiller/parameters/vmpressure_file_min 105984
-    write /sys/module/lowmemorykiller/parameters/enable_adaptive_lmk 0
-    write /sys/module/vmpressure/parameters/allocstall_threshold 0
     write /proc/sys/vm/swappiness 100
 
     # Reset read ahead for sda and set it for mmcblk0

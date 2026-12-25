@@ -156,4 +156,3 @@
 /(vendor|system/vendor)/lib(64)?/libeglc2d\.so              u:object_r:same_process_hal_file:s0
 /dev/bd7602-i2c       u:object_r:nfc_device:s0
 /dev/cxd224x-i2c      u:object_r:nfc_device:s0
-/(vendor|system/vendor)/bin/init\.lilac-cpuset\.sh              u:object_r:lilac_cpuset_exec:s0

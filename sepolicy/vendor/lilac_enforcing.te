@@ -10,5 +10,8 @@ allow vendor_init device:file { create write open };
 allow vendor_init cgroup:file getattr;
 get_prop(vendor_dataservice_app, vendor_default_prop)
 get_prop(hal_camera_somc, default_prop)
+get_prop(platform_app, bluetooth_finder_prop)
+binder_call(qtidataservices_app, location)
+dontaudit isolated_app content_capture_service:service_manager find;
 allow appdomain sysfs_kgsl:lnk_file read;
 allow system_app cgroup:dir search;

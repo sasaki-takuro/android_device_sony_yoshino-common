@@ -168,6 +168,14 @@ vendor.powerhal.adpf.uclamp_min.high_limit=512
 vendor.powerhal.adpf.uclamp_min.low_limit=0
 vendor.powerhal.adpf.uclamp_min.granularity=5
 
+# LMKD
+ro.lmk.kill_heaviest_task=true
+ro.lmk.kill_timeout_ms=100
+ro.lmk.swap_free_low_percentage=20
+ro.lmk.psi_partial_stall_ms=70
+ro.lmk.thrashing_limit=100
+ro.lmk.thrashing_limit_decay=10
+
 ### RADIO
 DEVICE_PROVISIONED=1
 persist.vendor.data.iwlan.enable=true

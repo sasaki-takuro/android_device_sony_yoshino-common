@@ -387,6 +387,10 @@ on boot
     # an ack packet comes out of order
     write /proc/sys/net/netfilter/nf_conntrack_tcp_be_liberal 1
 
+    # Reduce TCP idle restart latency and bufferbloat
+    write /proc/sys/net/ipv4/tcp_slow_start_after_idle 0
+    write /proc/sys/net/ipv4/tcp_notsent_lowat 131072
+
     # Set the console loglevel to < KERN_INFO
     # Set the default message loglevel to KERN_INFO
     write /proc/sys/kernel/printk "4 6 1 7"
@@ -534,6 +538,7 @@ on property:sys.boot_completed=1
 
     # Configure memory parameters
     write /proc/sys/vm/swappiness 100
+    write /proc/sys/vm/page-cluster 0
     write /sys/kernel/mm/lru_gen/min_ttl_ms 1000
 
     # Reset read ahead for sda and set it for mmcblk0

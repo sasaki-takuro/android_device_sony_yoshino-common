@@ -35,7 +35,6 @@ ro.qcom.ad=1
 ro.vendor.display.ad=1
 ro.vendor.display.ad.sdr_calib_data=/vendor/etc/ad_calib.cfg
 ro.vendor.display.sensortype=2
-debug.egl.force_1_4=1
 
 ro.qualcomm.cabl=0
 
@@ -47,8 +46,6 @@ debug.sf.hw=1
 vendor.display.disable_scaler=1
 vendor.display.perf_hint_window=50
 
-vendor.display.enable_default_color_mode=1
-
 ro.sys.colorgamut.supported=true
 persist.sys.colorgamut.mode=1
 
@@ -57,7 +54,6 @@ vendor.vidc.enc.disable.pq=true
 
 # OpenGLES version
 debug.hwui.renderer=skiagl
-debug.egl.blobcache.invalid=true
 ro.opengles.version=196610
 
 persist.hwc.enable_vds=1

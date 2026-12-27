@@ -42,7 +42,6 @@ vendor.display.enable_default_color_mode=1
 
 debug.renderengine.backend=skiagl
 debug.sf.enable_hwc_vds=1
-debug.sf.hw=1
 vendor.display.disable_scaler=1
 vendor.display.perf_hint_window=50
 
@@ -79,7 +78,6 @@ ro.semc.version.opencs=1
 ro.com.android.prov_mobiledata=false
 
 persist.data.netmgrd.qos.enable=true
-persist.vendor.data.mode=concurrent
 ro.vendor.use_data_netmgrd=true
 
 ril.subscription.types=NV,RUIM

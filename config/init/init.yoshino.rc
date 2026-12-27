@@ -27,10 +27,6 @@ on early-init
 
     write /sys/devices/soc/soc:fpc1145/uevent add
 
-    # Workarround for cache
-    rm /data/resource-cache
-    rm /data/system/package_cache 
-
 on init
     chmod 0664 /proc/rdtag
     chown root system /proc/rdtag
@@ -191,10 +187,6 @@ on post-fs-data
 
     # Fingerprint data folder
     mkdir /data/vendor/fpc 0770 system system
-
-    # Remove lost+found in user and userdebug
-    exec - system system -- /system/bin/rm -r /data/lost+found/.*
-    exec - system system -- /system/bin/rm -r /cache/lost+found/.*
 
     #### CHARGING
     # power_supply sysfs

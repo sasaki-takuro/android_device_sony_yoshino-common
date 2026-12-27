@@ -195,6 +195,9 @@ service vendor.qseecomd /vendor/bin/qseecomd
     task_profiles ServiceCapacityLow
 
 ### THERMAL MANAGER
+on boot
+    setprop vendor.thermal.link_ready 1
+
 service thermal-engine /system/vendor/bin/thermal-engine
     class main
     user root

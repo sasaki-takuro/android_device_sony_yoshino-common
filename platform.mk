@@ -28,6 +28,8 @@ PRODUCT_SOONG_NAMESPACES += \
     $(PLATFORM_PATH) \
     hardware/google/interfaces \
     hardware/google/pixel \
+    hardware/google/pixel/pixelstats \
+    hardware/google/pixel/thermal \
     $(PLATFORM_PATH)/hardware/qcom-caf/msm8998-media \
     hardware/qcom-caf/wlan \
     hardware/qcom-caf/wlan/qcwcn

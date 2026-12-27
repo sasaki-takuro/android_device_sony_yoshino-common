@@ -152,3 +152,4 @@
 
 /(vendor|system/vendor)/bin/hw/android\.hardware\.lights-service\.yoshino    u:object_r:hal_light_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.memtrack-service\.yoshino    u:object_r:hal_memtrack_default_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.thermal-service\.pixel    u:object_r:hal_thermal_default_exec:s0

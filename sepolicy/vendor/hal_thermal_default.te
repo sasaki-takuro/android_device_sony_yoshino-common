@@ -1,0 +1,17 @@
+# hal_thermal_default.te
+
+# Read-only access to /sys/devices/virtual/thermal (no w_file_perms)
+r_dir_file(hal_thermal_default, sysfs_thermal)
+
+# Uevent monitoring socket
+allow hal_thermal_default self:netlink_kobject_uevent_socket create_socket_perms_no_ioctl;
+
+# Read thermal properties
+get_prop(hal_thermal_default, vendor_thermal_prop)
+
+# Connect to AIDL Power HAL
+hal_client_domain(hal_thermal_default, hal_power)
+
+# Report thermal stats to AIDL Stats service
+allow hal_thermal_default fwk_stats_service:service_manager find;
+binder_call(hal_thermal_default, stats_service_server)

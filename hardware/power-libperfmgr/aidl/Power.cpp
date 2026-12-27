@@ -19,6 +19,7 @@
 
 #include "Power.h"
 
+#include <inttypes.h>
 #include <mutex>
 
 #include <android-base/file.h>
@@ -232,9 +233,10 @@ binder_status_t Power::dump(int fd, const char **, uint32_t) {
     std::string buf(::android::base::StringPrintf(
             "HintManager Running: %s\n"
             "VRMode: %s\n"
-            "SustainedPerformanceMode: %s\n",
+            "SustainedPerformanceMode: %s\n"
+            "AdpfRateNs: %" PRId64 "\n",
             boolToString(mHintManager->IsRunning()), boolToString(mVRModeOn),
-            boolToString(mSustainedPerfModeOn)));
+            boolToString(mSustainedPerfModeOn), mAdpfRateNs));
     // Dump nodes through libperfmgr
     mHintManager->DumpToFd(fd);
     if (!::android::base::WriteStringToFd(buf, fd)) {

@@ -58,3 +58,5 @@ genfscon sysfs /devices/virtual/switch/lid/state                        u:object
 genfscon sysfs /devices/soc/soc:qcom,cpubw            u:object_r:sysfs_msm_subsys:s0
 genfscon sysfs /devices/soc/soc:qcom,mincpubw         u:object_r:sysfs_msm_subsys:s0
 genfscon sysfs /devices/soc/18800000.qcom,icnss/net                        u:object_r:sysfs_net:s0
+
+genfscon sysfs /kernel/mm/lru_gen/min_ttl_ms                            u:object_r:sysfs_lru_gen_min_ttl_ms:s0

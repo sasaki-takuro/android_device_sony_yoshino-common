@@ -534,6 +534,7 @@ on property:sys.boot_completed=1
 
     # Configure memory parameters
     write /proc/sys/vm/swappiness 100
+    write /sys/kernel/mm/lru_gen/min_ttl_ms 1000
 
     # Reset read ahead for sda and set it for mmcblk0
     write /sys/block/sda/queue/nr_requests 128

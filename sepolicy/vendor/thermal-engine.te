@@ -3,6 +3,7 @@
 allow thermal-engine hwservicemanager:binder { call };
 
 get_prop(thermal-engine, hwservicemanager_prop)
+set_prop(thermal-engine, vendor_thermal_camera_prop)
 
 #/dev/socket/illumination
 unix_socket_connect(thermal-engine, illumination, illumination_service)

@@ -1,0 +1,24 @@
+{
+  "Profiles": [
+    {
+      "Name": "PreferIdleSet",
+      "Actions": []
+    },
+    {
+      "Name": "PreferHighCapSet",
+      "Actions": []
+    },
+    {
+      "Name": "SCHED_QOS_SENSITIVE_STANDARD",
+      "Actions": []
+    },
+    {
+      "Name": "SCHED_QOS_SENSITIVE_EXTREME",
+      "Actions": []
+    },
+    {
+      "Name": "SCHED_QOS_NONE",
+      "Actions": []
+    }
+  ]
+}

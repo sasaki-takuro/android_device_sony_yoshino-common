@@ -46,6 +46,7 @@ vendor.backlight_on                  u:object_r:vendor_backlighton_prop:s0
 vendor.disable.thermal               u:object_r:vendor_thermal_prop:s0
 vendor.pcc.mdp.rgb                   u:object_r:vendor_pcc_mdp_prop:s0
 vendor.powerhal.                     u:object_r:vendor_power_prop:s0
+persist.vendor.powerhal.             u:object_r:vendor_power_prop:s0
 vendor.somc.hdcp.                    u:object_r:vendor_somc_hdcp_prop:s0
 vendor.thermal.                      u:object_r:vendor_thermal_prop:s0
 vendor.thermal.camera.kill           u:object_r:vendor_thermal_camera_prop:s0

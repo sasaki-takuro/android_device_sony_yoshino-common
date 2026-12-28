@@ -55,6 +55,8 @@ ifeq ($(TARGET_USE_CUSTOM_POWERHINT),false)
 PRODUCT_COPY_FILES += \
     $(PLATFORM_PATH)/config/power/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 endif
+PRODUCT_COPY_FILES += \
+    $(PLATFORM_PATH)/config/power/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
 
 ### QMI_
 PRODUCT_COPY_FILES += \

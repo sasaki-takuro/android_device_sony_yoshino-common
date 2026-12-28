@@ -161,13 +161,6 @@ ro.oem_unlock_supported=1
 # PERF
 ro.vendor.extension_library=libqti-perfd-client.so
 
-# PowerHAL ADPF
-vendor.powerhal.adpf.rate=16666666
-vendor.powerhal.adpf.uclamp=true
-vendor.powerhal.adpf.uclamp_min.high_limit=512
-vendor.powerhal.adpf.uclamp_min.low_limit=0
-vendor.powerhal.adpf.uclamp_min.granularity=5
-
 # LMKD
 ro.lmk.kill_heaviest_task=true
 ro.lmk.kill_timeout_ms=100

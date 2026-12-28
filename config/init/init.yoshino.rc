@@ -23,8 +23,6 @@ on early-init
     chown root system /sys/kernel/debug
     chmod 0750 /sys/kernel/debug
 
-    write /sys/module/msm_rtb/parameters/enable 0
-
     write /sys/devices/soc/soc:fpc1145/uevent add
 
 on init

@@ -69,7 +69,7 @@
     <bool translatable="false" name="config_wifi_diagnostics_bugreport_enabled">true</bool>
 
     <!-- Integer indicating maximum hardware supported client number of soft ap -->
-    <integer translatable="false" name="config_wifiHardwareSoftapMaxClientCount">32</integer>
+    <integer translatable="false" name="config_wifiHardwareSoftapMaxClientCount">10</integer>
 
     <!-- Boolean indicating whether framework needs to set the tx power limit for meeting SAR
          requirements -->
